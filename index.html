@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Quiz Haiti</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="background"></div>
+
+  <main id="app">
+
+    <!-- HOME -->
+    <section id="home-screen" class="screen active">
+      <div class="glass-card home-card">
+
+        <h1>QUIZ HAITI</h1>
+        <p>Turismo e Cultura</p>
+
+        <div class="home-buttons">
+          <button id="new-group-btn" class="primary-btn">
+            Novo Grupo
+          </button>
+
+          <button id="ranking-btn" class="secondary-btn">
+            Ranking
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- NICKNAME -->
+    <section id="nickname-screen" class="screen">
+
+      <div class="glass-card nickname-card">
+
+        <h2>Nome da Equipe</h2>
+
+        <input
+          type="text"
+          id="nickname-input"
+          placeholder="Digite o apelido..."
+          maxlength="20"
+        >
+
+        <button id="continue-btn" class="primary-btn">
+          Continuar
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- RULES -->
+    <section id="rules-screen" class="screen">
+
+      <div class="glass-card rules-card">
+
+        <h2>Regras</h2>
+
+        <div class="rules-list">
+
+          <div class="rule">
+            🚫 Não olhar nos cartazes
+          </div>
+
+          <div class="rule">
+            🌐 Não usar internet
+          </div>
+
+          <div class="rule">
+            ⏳ Responder em até 40 segundos
+          </div>
+
+          <div class="rule">
+            🏆 Esperar a premiação final
+          </div>
+
+        </div>
+
+        <button id="start-quiz-btn" class="primary-btn">
+          Iniciar Quiz
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz-screen" class="screen">
+
+      <div class="top-bar">
+
+        <div>
+          <h3 id="team-name"></h3>
+          <span id="question-count"></span>
+        </div>
+
+        <div class="timer-box">
+          <svg class="progress-ring" width="90" height="90">
+            <circle class="ring-bg" cx="45" cy="45" r="38"/>
+            <circle class="ring-progress" cx="45" cy="45" r="38"/>
+          </svg>
+
+          <div id="timer">40</div>
+        </div>
+
+      </div>
+
+      <div class="progress-container">
+        <div id="progress-bar"></div>
+      </div>
+
+      <div class="glass-card quiz-card">
+
+        <div id="category" class="category"></div>
+
+        <h2 id="question"></h2>
+
+        <div id="answers" class="answers-grid"></div>
+
+      </div>
+
+    </section>
+
+    <!-- LOADING -->
+    <section id="loading-screen" class="screen">
+
+      <div class="glass-card loading-card">
+
+        <div class="loader"></div>
+
+        <h2>Calculando resultados...</h2>
+
+      </div>
+
+    </section>
+
+    <!-- RESULT -->
+    <section id="result-screen" class="screen">
+
+      <div class="glass-card result-card">
+
+        <h1>🏆 Resultado Final</h1>
+
+        <h2 id="final-team"></h2>
+
+        <div class="score-box">
+          <span id="final-score">0</span>
+          <small>PONTOS</small>
+        </div>
+
+        <div class="stats">
+
+          <div class="stat correct">
+            ✔ <span id="correct-count"></span>
+          </div>
+
+          <div class="stat wrong">
+            ✖ <span id="wrong-count"></span>
+          </div>
+
+        </div>
+
+        <div class="question-results">
+
+          <div>
+            <h3>Acertou</h3>
+            <ul id="correct-list"></ul>
+          </div>
+
+          <div>
+            <h3>Errou</h3>
+            <ul id="wrong-list"></ul>
+          </div>
+
+        </div>
+
+        <button id="finish-btn" class="primary-btn">
+          Próximo Grupo
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- RANKING -->
+    <section id="ranking-screen" class="screen">
+
+      <div class="glass-card ranking-card">
+
+        <h1>🏆 Ranking</h1>
+
+        <div id="ranking-list"></div>
+
+        <button id="back-home-btn" class="secondary-btn">
+          Voltar
+        </button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>
